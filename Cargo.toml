@@ -1,0 +1,16 @@
+[package]
+name = "agypilot"
+version = "0.1.0"
+edition = "2021"
+description = "Selective Rust supervisor for open Kitty/tmux agy & codex sessions using fzf + Gemini 4 Hydrogen (Medium)"
+
+[[bin]]
+name = "agypilot"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+chrono = "0.4"
+regex = "1.11"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
